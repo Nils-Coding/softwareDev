@@ -1,0 +1,819 @@
+
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+		02C0330248D7AF6D2CB7E29E  = {isa = PBXBuildFile; fileRef = 3D121FFD3483BDDDAEBD8C49 ; };
+		0376F415D075CA34D28CDD95  = {isa = PBXBuildFile; productRef = FB46383B0CC59997EE18A564 ; };
+		0DE0B2D3C6CEE72B46B2AE78  = {isa = PBXBuildFile; fileRef = 3AE6EC98BB793910E2C3D496 ; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		12EBFC6591E1DDAD822E256F  = {isa = PBXBuildFile; fileRef = 146CAC1D6102958654C9DFF5 ; };
+		184A69079D600CAF9BC3BFDB  = {isa = PBXBuildFile; fileRef = 76BA90AEEDFEC6BB2C4937FE ; };
+		213B2BDA18241D077D32121A  = {isa = PBXBuildFile; fileRef = 33ED90DC5C461AE062731B3B ; };
+		28C9DD438D26C0CE3D9EFFF5  = {isa = PBXBuildFile; fileRef = 83A706679258899BCB712A1D ; };
+		3402046BEC53790E1AB315D3  = {isa = PBXBuildFile; fileRef = 096C133078E784B37D04FF69 ; };
+		36C40C1E3D068CA608D716C3  = {isa = PBXBuildFile; fileRef = C52388428A7E4F9E069753DF ; };
+		36E5AB34F056917AAD249B61  = {isa = PBXBuildFile; fileRef = C98CE209C860D209802D25D0 ; };
+		421575E17507D077D074F997  = {isa = PBXBuildFile; fileRef = A4F6BF3113CBDF9C20FBB888 ; };
+		4404C273DF5C645165A249E8  = {isa = PBXBuildFile; fileRef = 9A63BBD7147237DDBA5CF115 ; };
+		4DA11E06A087FBE86A26E3D3  = {isa = PBXBuildFile; fileRef = F42C068F0B0E1D7CA4536EDC ; };
+		4F0004007E151C5088AC81BB  = {isa = PBXBuildFile; fileRef = 300E32EEB74CE8693F8A0441 ; };
+		501F86DDD7F55FD668936BD6  = {isa = PBXBuildFile; fileRef = 748996293962D6271C99490C ; };
+		5847613419DE13A5BBFBF801  = {isa = PBXBuildFile; fileRef = FF4BA62ED5F2D873CF59CE7B ; };
+		5FDF95C9A600C720EC784A2B  = {isa = PBXBuildFile; fileRef = 7E11F20907F622FDDCE8D742 ; };
+		693BE0AC1AA938B8546ED440  = {isa = PBXBuildFile; fileRef = 1BA03B091F4E84700B987467 ; };
+		77519D9864731D4D6F4C33DE  = {isa = PBXBuildFile; fileRef = D39E1C628C2EC97081E35DF8 ; };
+		7D669C9C363D663C9B46F1DB  = {isa = PBXBuildFile; fileRef = 60598A37230DC4D6926E6972 ; };
+		7E1BEDE22FB394990077DF93  = {isa = PBXBuildFile; fileRef = 7E1BEDE12FB394990077DF93 ; };
+		7E1E57A89257C945233CC3E1  = {isa = PBXBuildFile; fileRef = CD9B15283823DC3A63BA0666 ; };
+		85385453FE2BEDBDBF7A6C5C  = {isa = PBXBuildFile; fileRef = 6AC9F2E01E9C2191E7E63A23 ; };
+		854AEB3302B5D0C34753970D  = {isa = PBXBuildFile; fileRef = A76EF987E43EFC23E42E86EC ; };
+		86016E2B036330C9B213749C  = {isa = PBXBuildFile; fileRef = 19ACAD778F12935F0AF14649 ; };
+		89B663B11437CB2F9132C0D7  = {isa = PBXBuildFile; fileRef = 0F3D194F01A54792C02DEBB3 ; };
+		8C669AD1D9FBD6AA3310E357  = {isa = PBXBuildFile; fileRef = 312EBD3BC8683212A2E44338 ; };
+		9009534C7C46A355FDAC12E1  = {isa = PBXBuildFile; fileRef = 29657FA21D6095D6A2A0DB9F ; };
+		9BCF0E14FF1FB0512A4B7260  = {isa = PBXBuildFile; fileRef = 40AEEBDC8979CBF60A40D45B ; };
+		A02F8E5F92F4464FBAAA1002  = {isa = PBXBuildFile; fileRef = A02F8E5F92F4464FBAAA1001 ; };
+		A53D5079AE9FB4420D8625FD  = {isa = PBXBuildFile; fileRef = 9925243163139E18CDD1D1D2 ; };
+		AC4D796ECC8B229DC56058AE  = {isa = PBXBuildFile; fileRef = FEFC006AD2FDA23215A471D1 ; };
+		BB1A9FF8EF386C32D348E25A  = {isa = PBXBuildFile; fileRef = 0D52861F3E081AA7761B4A2E ; };
+		C708F4350F079D0458DF76C2  = {isa = PBXBuildFile; fileRef = E204A3FF27B10392726AE34A ; };
+		C89B1A2BB9E1FFC184058A81  = {isa = PBXBuildFile; fileRef = CA11706BB4DF88CF33FBCA9E ; };
+		D95B56EE950C483A28B8C613  = {isa = PBXBuildFile; fileRef = 3B8FF2EF4896EA97DCC073E9 ; };
+		E07F04D95B15C17D627EE8ED  = {isa = PBXBuildFile; fileRef = 4141BA46D8523AE8B61D6ADE ; };
+		E28B944550425D04F155EE35  = {isa = PBXBuildFile; fileRef = 49EFEAC79A7796DB7D633940 ; };
+		E6510F5DCB94EAF99EF52BBD  = {isa = PBXBuildFile; fileRef = FC84329AE1A29B948D0E445D ; };
+		F1251F04AFB8A5D100ACC13A  = {isa = PBXBuildFile; fileRef = 6C7462B4A675BCCAEAC0FE96 ; };
+		F605152EC720DC606D24ED5C  = {isa = PBXBuildFile; fileRef = 8E51FCC4253765F668B76DB4 ; };
+		FD2C09AD5BDA586C0C94E3D1  = {isa = PBXBuildFile; fileRef = 342F0EBC27B6E2040464F8F6 ; };
+		FDBADE51E675EBAE2613663C  = {isa = PBXBuildFile; fileRef = 3268C2EA3AD7DBC8D27DE9EC ; };
+		FE8325ED10DCC7C961D39E26  = {isa = PBXBuildFile; fileRef = EA1DAF21AB9AAC730E3321F3 ; };
+
+		05E0332ED7C04584A810FF7D  = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A151AFA5DD37755AB699482 ;
+			proxyType = 1;
+			remoteGlobalIDString = 71D1F50E3FE6B343F877082D;
+			remoteInfo = SignalSense;
+		};
+		98B6A8254FB157E5A4778ACB  = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A151AFA5DD37755AB699482 ;
+			proxyType = 1;
+			remoteGlobalIDString = E1E999E2391A7C0D2289DCDA;
+			remoteInfo = SignalSenseWatch;
+		};
+
+		5854DD66F17310BE87BBB407  = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				0DE0B2D3C6CEE72B46B2AE78 ,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		096C133078E784B37D04FF69  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		0D52861F3E081AA7761B4A2E  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugDetectionView.swift; sourceTree = "<group>"; };
+		0F3D194F01A54792C02DEBB3  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPreferencesView.swift; sourceTree = "<group>"; };
+		146CAC1D6102958654C9DFF5  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSLAMDetectionBackend.swift; sourceTree = "<group>"; };
+		19ACAD778F12935F0AF14649  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalSenseApp.swift; sourceTree = "<group>"; };
+		1BA03B091F4E84700B987467  = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		29657FA21D6095D6A2A0DB9F  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		300E32EEB74CE8693F8A0441  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		312EBD3BC8683212A2E44338  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+		3268C2EA3AD7DBC8D27DE9EC  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringStatusCard.swift; sourceTree = "<group>"; };
+		33ED90DC5C461AE062731B3B  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundsViewModel.swift; sourceTree = "<group>"; };
+		342F0EBC27B6E2040464F8F6  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceIndicator.swift; sourceTree = "<group>"; };
+		3AE6EC98BB793910E2C3D496  = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SignalSenseWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B8FF2EF4896EA97DCC073E9  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertModalView.swift; sourceTree = "<group>"; };
+		3D121FFD3483BDDDAEBD8C49  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSTypography.swift; sourceTree = "<group>"; };
+		40AEEBDC8979CBF60A40D45B  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		4141BA46D8523AE8B61D6ADE  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		49EFEAC79A7796DB7D633940  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		60598A37230DC4D6926E6972  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
+		6AC9F2E01E9C2191E7E63A23  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		6C34D1445ABC80DB97B8DDCA  = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SignalSense.entitlements; sourceTree = "<group>"; };
+		6C7462B4A675BCCAEAC0FE96  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSModifiers.swift; sourceTree = "<group>"; };
+		748996293962D6271C99490C  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCapture.swift; sourceTree = "<group>"; };
+		76BA90AEEDFEC6BB2C4937FE  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioDenoiser.swift; sourceTree = "<group>"; };
+		7E11F20907F622FDDCE8D742  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSSpacing.swift; sourceTree = "<group>"; };
+		7E1BEDE12FB394990077DF93  = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		83A706679258899BCB712A1D  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectrogramView.swift; sourceTree = "<group>"; };
+		8E51FCC4253765F668B76DB4  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		948687AE7D62C34954B83BC5  = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SignalSenseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9925243163139E18CDD1D1D2  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionButton.swift; sourceTree = "<group>"; };
+		9A63BBD7147237DDBA5CF115  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A02F8E5F92F4464FBAAA1001  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertSuppressionPolicyTests.swift; sourceTree = "<group>"; };
+		A33899109AB3882B4FA4B1EF  = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A4F6BF3113CBDF9C20FBB888  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A76EF987E43EFC23E42E86EC  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEvent.swift; sourceTree = "<group>"; };
+		C52388428A7E4F9E069753DF  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundsView.swift; sourceTree = "<group>"; };
+		C98CE209C860D209802D25D0  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModels.swift; sourceTree = "<group>"; };
+		CA11706BB4DF88CF33FBCA9E  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCaptureWindowTests.swift; sourceTree = "<group>"; };
+		CD9B15283823DC3A63BA0666  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSColors.swift; sourceTree = "<group>"; };
+		D39E1C628C2EC97081E35DF8  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GettingStartedView.swift; sourceTree = "<group>"; };
+		D4CE0E9CA89D1C2D9F6D0881  = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SignalSense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D5E6DC89AE08478B5FAE2BE4  = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E204A3FF27B10392726AE34A  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		EA1DAF21AB9AAC730E3321F3  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundDetectionService.swift; sourceTree = "<group>"; };
+		F42C068F0B0E1D7CA4536EDC  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		FC84329AE1A29B948D0E445D  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEventRow.swift; sourceTree = "<group>"; };
+		FEFC006AD2FDA23215A471D1  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAlertView.swift; sourceTree = "<group>"; };
+		FF4BA62ED5F2D873CF59CE7B  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundCategoryRegistryNormalizationTests.swift; sourceTree = "<group>"; };
+
+		01F4FEDB6EFA3749B302F510  = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0376F415D075CA34D28CDD95 ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		0A3F1355B85927D2EE5C74FD  = {
+			isa = PBXGroup;
+			children = (
+				A33899109AB3882B4FA4B1EF ,
+				6C34D1445ABC80DB97B8DDCA ,
+				56693FDE2480CFDBD0AE23FA ,
+				CEEA2C2DDFDB275F5DE41BEA ,
+				1AD893D8CF3CCD7E8A0275DF ,
+				EACF5D5A9FE15CD24F479BDF ,
+				95A0C2715DF0579BD056B4A6 ,
+				FD1565F5765B5E66F8896A3D ,
+				2F9CDFFDCDB2A88B96F4FACA ,
+				B99E4CF1D3885B8C0A776620 ,
+				A34E5AB5995200783C7FA7AC ,
+				7E1BEDE12FB394990077DF93 ,
+			);
+			path = SignalSense;
+			sourceTree = "<group>";
+		};
+		0B048531A5742AE7B0EFD676  = {
+			isa = PBXGroup;
+			children = (
+				A02F8E5F92F4464FBAAA1001 ,
+				CA11706BB4DF88CF33FBCA9E ,
+				FF4BA62ED5F2D873CF59CE7B ,
+			);
+			path = SignalSenseTests;
+			sourceTree = "<group>";
+		};
+		129450E2CF81091B55D92FE0  = {
+			isa = PBXGroup;
+			children = (
+				D5E6DC89AE08478B5FAE2BE4 ,
+				FEFC006AD2FDA23215A471D1 ,
+				60598A37230DC4D6926E6972 ,
+			);
+			path = SignalSenseWatch;
+			sourceTree = "<group>";
+		};
+		16C02A5474D0D52014EC49EC  = {
+			isa = PBXGroup;
+			children = (
+				3B8FF2EF4896EA97DCC073E9 ,
+				342F0EBC27B6E2040464F8F6 ,
+				3268C2EA3AD7DBC8D27DE9EC ,
+				9925243163139E18CDD1D1D2 ,
+				312EBD3BC8683212A2E44338 ,
+				29657FA21D6095D6A2A0DB9F ,
+				6AC9F2E01E9C2191E7E63A23 ,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		1AD893D8CF3CCD7E8A0275DF  = {
+			isa = PBXGroup;
+			children = (
+				76BA90AEEDFEC6BB2C4937FE ,
+				EA1DAF21AB9AAC730E3321F3 ,
+				146CAC1D6102958654C9DFF5 ,
+			);
+			path = Detection;
+			sourceTree = "<group>";
+		};
+		1B69E7F0BDF4E9397F9CA926  = {
+			isa = PBXGroup;
+			children = (
+				0F3D194F01A54792C02DEBB3 ,
+				0D52861F3E081AA7761B4A2E ,
+				D39E1C628C2EC97081E35DF8 ,
+				F42C068F0B0E1D7CA4536EDC ,
+				A4F6BF3113CBDF9C20FBB888 ,
+				300E32EEB74CE8693F8A0441 ,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		1DB3D06D178C29644A91FCA0  = {
+			isa = PBXGroup;
+			children = (
+				D4CE0E9CA89D1C2D9F6D0881 ,
+				948687AE7D62C34954B83BC5 ,
+				3AE6EC98BB793910E2C3D496 ,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F9CDFFDCDB2A88B96F4FACA  = {
+			isa = PBXGroup;
+			children = (
+				16C02A5474D0D52014EC49EC ,
+				76C70615DF82ADDDA7B425F2 ,
+				CF7CB35AC15BBBF5125CC196 ,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		53C8EC955622B5D5F4518DB0 = {
+			isa = PBXGroup;
+			children = (
+				0A3F1355B85927D2EE5C74FD ,
+				0B048531A5742AE7B0EFD676 ,
+				129450E2CF81091B55D92FE0 ,
+				1DB3D06D178C29644A91FCA0 ,
+			);
+			sourceTree = "<group>";
+		};
+		56693FDE2480CFDBD0AE23FA  = {
+			isa = PBXGroup;
+			children = (
+				9A63BBD7147237DDBA5CF115 ,
+				19ACAD778F12935F0AF14649 ,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		62B14A4F8881E2A02C099AD0  = {
+			isa = PBXGroup;
+			children = (
+				49EFEAC79A7796DB7D633940 ,
+				E204A3FF27B10392726AE34A ,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		6ABE489FCE68DDEBB53EB30E  = {
+			isa = PBXGroup;
+			children = (
+				FC84329AE1A29B948D0E445D ,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		76C70615DF82ADDDA7B425F2  = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = MockData;
+			sourceTree = "<group>";
+		};
+		95A0C2715DF0579BD056B4A6  = {
+			isa = PBXGroup;
+			children = (
+				4141BA46D8523AE8B61D6ADE ,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A34E5AB5995200783C7FA7AC  = {
+			isa = PBXGroup;
+			children = (
+				D124699954F01228B19ACAE7 ,
+				62B14A4F8881E2A02C099AD0 ,
+				1B69E7F0BDF4E9397F9CA926 ,
+				F8291512CF17ED5447958E15 ,
+			);
+			path = Tabs;
+			sourceTree = "<group>";
+		};
+		B99E4CF1D3885B8C0A776620  = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = SignalSenseTests;
+			sourceTree = "<group>";
+		};
+		CEEA2C2DDFDB275F5DE41BEA  = {
+			isa = PBXGroup;
+			children = (
+				CD9B15283823DC3A63BA0666 ,
+				6C7462B4A675BCCAEAC0FE96 ,
+				7E11F20907F622FDDCE8D742 ,
+				3D121FFD3483BDDDAEBD8C49 ,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		CF7CB35AC15BBBF5125CC196  = {
+			isa = PBXGroup;
+			children = (
+				8E51FCC4253765F668B76DB4 ,
+				C98CE209C860D209802D25D0 ,
+				A76EF987E43EFC23E42E86EC ,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D124699954F01228B19ACAE7  = {
+			isa = PBXGroup;
+			children = (
+				40AEEBDC8979CBF60A40D45B ,
+				096C133078E784B37D04FF69 ,
+				6ABE489FCE68DDEBB53EB30E ,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		EACF5D5A9FE15CD24F479BDF  = {
+			isa = PBXGroup;
+			children = (
+				748996293962D6271C99490C ,
+				83A706679258899BCB712A1D ,
+			);
+			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		F8291512CF17ED5447958E15  = {
+			isa = PBXGroup;
+			children = (
+				C52388428A7E4F9E069753DF ,
+				33ED90DC5C461AE062731B3B ,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		FD1565F5765B5E66F8896A3D  = {
+			isa = PBXGroup;
+			children = (
+				1BA03B091F4E84700B987467 ,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+
+		09FC2A97E505A5F06235B6BF  = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE90CED9BCFAE67ECFD80BEE ;
+			buildPhases = (
+				46852FFF6452CF6BB8325544 ,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A76D035B22D9FC5D384AE28A ,
+			);
+			name = SignalSenseTests;
+			packageProductDependencies = (
+			);
+			productName = SignalSenseTests;
+			productReference = 948687AE7D62C34954B83BC5 ;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		71D1F50E3FE6B343F877082D  = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C328AE29E678A2BBAE699E8 ;
+			buildPhases = (
+				6D3E0A0C7FBB5BEEB45A2CC6 ,
+				59B4633424EA83F24E0F7E8F ,
+				01F4FEDB6EFA3749B302F510 ,
+				5854DD66F17310BE87BBB407 ,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				78D0F91EBB2597805F30D1BC ,
+			);
+			name = SignalSense;
+			packageProductDependencies = (
+				FB46383B0CC59997EE18A564 ,
+			);
+			productName = SignalSense;
+			productReference = D4CE0E9CA89D1C2D9F6D0881 ;
+			productType = "com.apple.product-type.application";
+		};
+		E1E999E2391A7C0D2289DCDA  = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39C2B9C9EE11D274A80FF472 ;
+			buildPhases = (
+				E76E835C646EE3BCEEE6B13E ,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SignalSenseWatch;
+			packageProductDependencies = (
+			);
+			productName = SignalSenseWatch;
+			productReference = 3AE6EC98BB793910E2C3D496 ;
+			productType = "com.apple.product-type.application";
+		};
+
+		6A151AFA5DD37755AB699482  = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					09FC2A97E505A5F06235B6BF = {
+						DevelopmentTeam = Y9GX8Q84Q8;
+					};
+				};
+			};
+			buildConfigurationList = 22491044B0EACEB2EAEC472A ;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 53C8EC955622B5D5F4518DB0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				95202F7115002B57460BD6E9 ,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1DB3D06D178C29644A91FCA0 ;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71D1F50E3FE6B343F877082D ,
+				09FC2A97E505A5F06235B6BF ,
+				E1E999E2391A7C0D2289DCDA ,
+			);
+		};
+
+		59B4633424EA83F24E0F7E8F  = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				693BE0AC1AA938B8546ED440 ,
+				7E1BEDE22FB394990077DF93 ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		46852FFF6452CF6BB8325544  = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A02F8E5F92F4464FBAAA1002 ,
+				C89B1A2BB9E1FFC184058A81 ,
+				5847613419DE13A5BBFBF801 ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D3E0A0C7FBB5BEEB45A2CC6  = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D95B56EE950C483A28B8C613 ,
+				89B663B11437CB2F9132C0D7 ,
+				501F86DDD7F55FD668936BD6 ,
+				184A69079D600CAF9BC3BFDB ,
+				FD2C09AD5BDA586C0C94E3D1 ,
+				4404C273DF5C645165A249E8 ,
+				F605152EC720DC606D24ED5C ,
+				BB1A9FF8EF386C32D348E25A ,
+				77519D9864731D4D6F4C33DE ,
+				9BCF0E14FF1FB0512A4B7260 ,
+				3402046BEC53790E1AB315D3 ,
+				E28B944550425D04F155EE35 ,
+				C708F4350F079D0458DF76C2 ,
+				FDBADE51E675EBAE2613663C ,
+				E07F04D95B15C17D627EE8ED ,
+				4DA11E06A087FBE86A26E3D3 ,
+				421575E17507D077D074F997 ,
+				A53D5079AE9FB4420D8625FD ,
+				7E1E57A89257C945233CC3E1 ,
+				12EBFC6591E1DDAD822E256F ,
+				F1251F04AFB8A5D100ACC13A ,
+				5FDF95C9A600C720EC784A2B ,
+				02C0330248D7AF6D2CB7E29E ,
+				8C669AD1D9FBD6AA3310E357 ,
+				36E5AB34F056917AAD249B61 ,
+				4F0004007E151C5088AC81BB ,
+				86016E2B036330C9B213749C ,
+				FE8325ED10DCC7C961D39E26 ,
+				854AEB3302B5D0C34753970D ,
+				E6510F5DCB94EAF99EF52BBD ,
+				36C40C1E3D068CA608D716C3 ,
+				213B2BDA18241D077D32121A ,
+				28C9DD438D26C0CE3D9EFFF5 ,
+				9009534C7C46A355FDAC12E1 ,
+				85385453FE2BEDBDBF7A6C5C ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E76E835C646EE3BCEEE6B13E  = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC4D796ECC8B229DC56058AE ,
+				7D669C9C363D663C9B46F1DB ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		78D0F91EBB2597805F30D1BC  = {
+			isa = PBXTargetDependency;
+			target = E1E999E2391A7C0D2289DCDA ;
+			targetProxy = 98B6A8254FB157E5A4778ACB ;
+		};
+		A76D035B22D9FC5D384AE28A  = {
+			isa = PBXTargetDependency;
+			target = 71D1F50E3FE6B343F877082D ;
+			targetProxy = 05E0332ED7C04584A810FF7D ;
+		};
+
+		0367C907B4AECC7DBC78405A  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Y9GX8Q84Q8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		1A9ED96F9C767372A977EA41  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SignalSense/SignalSense.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 88ASPXZFUB;
+				INFOPLIST_FILE = SignalSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tsa.signalsense;
+				PRODUCT_NAME = SignalSense;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23373FBA410C9892EE1FACCB  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 88ASPXZFUB;
+				INFOPLIST_FILE = SignalSenseWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tsa.signalsense.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		3E119E0D2082BD477A7B8D0F  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SignalSense/SignalSense.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 88ASPXZFUB;
+				INFOPLIST_FILE = SignalSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tsa.signalsense;
+				PRODUCT_NAME = SignalSense;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5B282A38BE2CFFF208F1CC1D  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 88ASPXZFUB;
+				INFOPLIST_FILE = SignalSenseWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.tsa.signalsense.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		7BD3609A669C4E8AE7B5C928  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.llom.signalsense.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SignalSense.app/SignalSense";
+			};
+			name = Debug;
+		};
+		B8865FDF10ADBD2018BD28BF  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Y9GX8Q84Q8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		BE561F5CA85BA6FB45F46050  = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.llom.signalsense.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SignalSense.app/SignalSense";
+			};
+			name = Release;
+		};
+
+		22491044B0EACEB2EAEC472A  = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8865FDF10ADBD2018BD28BF ,
+				0367C907B4AECC7DBC78405A ,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		39C2B9C9EE11D274A80FF472  = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B282A38BE2CFFF208F1CC1D ,
+				23373FBA410C9892EE1FACCB ,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C328AE29E678A2BBAE699E8  = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E119E0D2082BD477A7B8D0F ,
+				1A9ED96F9C767372A977EA41 ,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE90CED9BCFAE67ECFD80BEE  = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BD3609A669C4E8AE7B5C928 ,
+				BE561F5CA85BA6FB45F46050 ,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+
+		95202F7115002B57460BD6E9  = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/llominski/SSLAM-apple.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+
+		FB46383B0CC59997EE18A564  = {
+			isa = XCSwiftPackageProductDependency;
+			package = 95202F7115002B57460BD6E9 ;
+			productName = SSLAM;
+		};
+
+	};
+	rootObject = 6A151AFA5DD37755AB699482 ;
+}

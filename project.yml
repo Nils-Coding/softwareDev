@@ -1,0 +1,87 @@
+name: SignalSense
+options:
+  bundleIdPrefix: dev.llom.signalsense
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: Y9GX8Q84Q8
+packages:
+  SSLAMApple:
+    url: https://github.com/llominski/SSLAM-apple.git
+    branch: main
+targets:
+  SignalSense:
+    type: application
+    platform: iOS
+    sources:
+      - path: SignalSense
+    info:
+      path: SignalSense/Info.plist
+      properties:
+        NSMicrophoneUsageDescription: "SignalSense monitors environmental sounds to alert you when important sounds are detected. Audio is processed entirely on-device and never recorded or transmitted."
+        UIBackgroundModes:
+          - audio
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIApplicationSupportsIndirectInputEvents: true
+        UIRequiresFullScreen: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~iPad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    dependencies:
+      - package: SSLAMApple
+        product: SSLAM
+      - target: SignalSenseWatch
+        embed: true
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        PRODUCT_BUNDLE_IDENTIFIER: dev.llom.signalsense
+        PRODUCT_NAME: SignalSense
+        SWIFT_EMIT_LOC_STRINGS: YES
+        CODE_SIGN_ENTITLEMENTS: SignalSense/SignalSense.entitlements
+  SignalSenseWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget:
+      watchOS: "10.0"
+    sources:
+      - SignalSenseWatch
+    info:
+      path: SignalSenseWatch/Info.plist
+      properties:
+        CFBundleDisplayName: SignalSense
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: dev.llom.signalsense
+        WKWatchOnly: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.llom.signalsense.watchkitapp
+        SWIFT_EMIT_LOC_STRINGS: YES
+        TARGETED_DEVICE_FAMILY: "4"
+  SignalSenseTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SignalSenseTests
+    dependencies:
+      - target: SignalSense
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.llom.signalsense.tests
+        GENERATE_INFOPLIST_FILE: YES
